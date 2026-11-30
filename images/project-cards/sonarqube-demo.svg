@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="172" viewBox="0 0 380 172" role="img" aria-labelledby="title desc">
+  <title id="title">SonarQube Demo</title><desc id="desc">Static analysis and quality checks</desc>
+  <rect x="0.5" y="0.5" width="379" height="171" rx="12" fill="#171B22" stroke="#30363D"/>
+  <rect x="18" y="18" width="42" height="42" rx="10" fill="#E3B341" fill-opacity=".12"/>
+  <g transform="translate(26 26)" fill="none" stroke="#E3B341" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m14 2 3 3 4-.2.2 4 3 3-3 3-.2 4-4-.2-3 3-3-3-4 .2-.2-4-3-3 3-3 .2-4 4 .2z"/><path d="m9 13 3 3 6-7"/></g>
+  <text x="72" y="34" fill="#E3B341" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">CODE QUALITY</text>
+  <text x="72" y="51" fill="#8B949E" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9">JSLBK / GITHUB</text>
+  <text x="20" y="91" fill="#F0F6FC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">SonarQube Demo</text>
+  <text x="20" y="113" fill="#8B949E" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Static analysis and quality checks</text>
+  <path d="M20 130H360" stroke="#30363D"/>
+  <text x="20" y="151" fill="#AAB4C0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="600" letter-spacing=".35">SONARQUBE  ·  CI  ·  QUALITY GATES</text>
+  <text x="360" y="151" fill="#E3B341" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" text-anchor="end">VIEW REPOSITORY ↗</text>
+</svg>
