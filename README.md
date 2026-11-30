@@ -37,10 +37,10 @@ I'm a dedicated <code>QA Specialist</code> with a solid background in manual and
 
 ## 📂 Projects:
 
-[![UI Test Automation](https://gh-card.dev/repos/jslbk/ui_test_automation.svg?theme=github_dark)](https://github.com/jslbk/ui_test_automation)
-[![Mobile Tests](https://gh-card.dev/repos/jslbk/mobile_tests.svg?theme=github_dark)](https://github.com/jslbk/mobile_tests)
-[![API Tests](https://gh-card.dev/repos/jslbk/rest_api_test_project.svg?theme=github_dark)](https://github.com/jslbk/rest_api_test_project)
-[![API Tests](https://gh-card.dev/repos/jslbk/sonarqube-demo.svg?theme=github_dark)](https://github.com/jslbk/sonarqube-demo)
+<p align="center">
+<a href="https://github.com/jslbk/ui_test_automation"><img src="images/project-cards/ui-test-automation.svg" width="49%"></a> <a href="https://github.com/jslbk/mobile_tests"><img src="images/project-cards/mobile-tests.svg" width="49%"></a><br>
+<a href="https://github.com/jslbk/rest_api_test_project"><img src="images/project-cards/api-tests.svg" width="49%"></a> <a href="https://github.com/jslbk/sonarqube-demo"><img src="images/project-cards/sonarqube-demo.svg" width="49%"></a>
+</p>
 
 ---
 
